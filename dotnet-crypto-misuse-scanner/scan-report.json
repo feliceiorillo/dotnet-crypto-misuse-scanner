@@ -1,0 +1,273 @@
+{
+  "scanDate": "2025-12-24 14:02:18",
+  "securityScore": 0,
+  "totalFindings": 21,
+  "summary": [
+    {
+      "severity": "CRITICAL",
+      "count": 15
+    },
+    {
+      "severity": "HIGH",
+      "count": 5
+    },
+    {
+      "severity": "MEDIUM",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "ruleId": "CRYPTO-002",
+      "title": "Password Hashing Misuse",
+      "severity": "CRITICAL",
+      "description": "Using weak hash algorithms (SHA-*, MD5) for password hashing instead of purpose-built password hashing functions.",
+      "remediation": "Use purpose-built password hashing functions like BCrypt, Argon2, or PBKDF2 (Rfc2898DeriveBytes) with high iteration counts.",
+      "location": {
+        "filePath": ".\\Rules\\PasswordHashingMisuseRule.cs",
+        "lineNumber": 10
+      },
+      "codeSnippet": "public override string Description =\u003E \u0022Using weak hash algorithms (SHA-*, MD5) for password hashing instead of purpose-built password hashing functions.\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-002",
+      "title": "Password Hashing Misuse",
+      "severity": "CRITICAL",
+      "description": "Using weak hash algorithms (SHA-*, MD5) for password hashing instead of purpose-built password hashing functions.",
+      "remediation": "Use purpose-built password hashing functions like BCrypt, Argon2, or PBKDF2 (Rfc2898DeriveBytes) with high iteration counts.",
+      "location": {
+        "filePath": ".\\Rules\\PasswordHashingMisuseRule.cs",
+        "lineNumber": 16
+      },
+      "codeSnippet": "new Regex(@\u0022(SHA|MD5).*\\b(password|pass|pwd)\\b\u0022, RegexOptions.IgnoreCase),"
+    },
+    {
+      "ruleId": "CRYPTO-002",
+      "title": "Password Hashing Misuse",
+      "severity": "CRITICAL",
+      "description": "Using weak hash algorithms (SHA-*, MD5) for password hashing instead of purpose-built password hashing functions.",
+      "remediation": "Use purpose-built password hashing functions like BCrypt, Argon2, or PBKDF2 (Rfc2898DeriveBytes) with high iteration counts.",
+      "location": {
+        "filePath": ".\\Rules\\PasswordHashingMisuseRule.cs",
+        "lineNumber": 17
+      },
+      "codeSnippet": "new Regex(@\u0022\\b(password|pass|pwd)\\b.*\\b(SHA|MD5)\u0022, RegexOptions.IgnoreCase)"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\Rules\\WeakHashAlgorithmRule.cs",
+        "lineNumber": 10
+      },
+      "codeSnippet": "public override string Description =\u003E \u0022Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\Rules\\WeakHashAlgorithmRule.cs",
+        "lineNumber": 10
+      },
+      "codeSnippet": "public override string Description =\u003E \u0022Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\Rules\\WeakHashAlgorithmRule.cs",
+        "lineNumber": 10
+      },
+      "codeSnippet": "public override string Description =\u003E \u0022Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 10
+      },
+      "codeSnippet": "var hash = MD5.Create();"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 11
+      },
+      "codeSnippet": "var sha1 = SHA1.Create();"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 12
+      },
+      "codeSnippet": "var hmac = new HMACSHA1();"
+    },
+    {
+      "ruleId": "CRYPTO-001",
+      "title": "Weak or Broken Hash Algorithm",
+      "severity": "CRITICAL",
+      "description": "Use of cryptographically weak hash algorithms (MD5, SHA1, HMACSHA1, TripleDES, RC2) that are vulnerable to collision attacks.",
+      "remediation": "Use SHA-256, SHA-384, or SHA-512 from the SHA-2 family. For HMAC, use HMACSHA256 or stronger.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 13
+      },
+      "codeSnippet": "var des = TripleDES.Create();"
+    },
+    {
+      "ruleId": "CRYPTO-002",
+      "title": "Password Hashing Misuse",
+      "severity": "CRITICAL",
+      "description": "Using weak hash algorithms (SHA-*, MD5) for password hashing instead of purpose-built password hashing functions.",
+      "remediation": "Use purpose-built password hashing functions like BCrypt, Argon2, or PBKDF2 (Rfc2898DeriveBytes) with high iteration counts.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 19
+      },
+      "codeSnippet": "var hash = SHA256.HashData(Encoding.UTF8.GetBytes(password));"
+    },
+    {
+      "ruleId": "CRYPTO-005",
+      "title": "AES Misconfiguration",
+      "severity": "CRITICAL",
+      "description": "ECB mode is insecure as it doesn\u0027t provide semantic security. Identical plaintext blocks produce identical ciphertext blocks.",
+      "remediation": "Use CBC or GCM mode with randomly generated IVs. Never hardcode IVs. Use RandomNumberGenerator to generate unique IVs for each encryption operation.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 38
+      },
+      "codeSnippet": "aes.Mode = CipherMode.ECB;"
+    },
+    {
+      "ruleId": "CRYPTO-005",
+      "title": "AES Misconfiguration",
+      "severity": "CRITICAL",
+      "description": "Hardcoded or zero-initialized IV detected. IVs must be unique and unpredictable for each encryption.",
+      "remediation": "Use CBC or GCM mode with randomly generated IVs. Never hardcode IVs. Use RandomNumberGenerator to generate unique IVs for each encryption operation.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 39
+      },
+      "codeSnippet": "aes.IV = new byte[16];"
+    },
+    {
+      "ruleId": "CRYPTO-006",
+      "title": "Hardcoded Secret",
+      "severity": "CRITICAL",
+      "description": "String literals found near cryptographic keywords (key, secret, password, token), indicating possible hardcoded secrets.",
+      "remediation": "Store secrets in secure configuration (Azure Key Vault, environment variables, user secrets). Never commit secrets to source code.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 44
+      },
+      "codeSnippet": "string apiKey = \u0022ABCDEFGHIJKLMNOPabcdefghijklmnop1234567890\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-006",
+      "title": "Hardcoded Secret",
+      "severity": "CRITICAL",
+      "description": "String literals found near cryptographic keywords (key, secret, password, token), indicating possible hardcoded secrets.",
+      "remediation": "Store secrets in secure configuration (Azure Key Vault, environment variables, user secrets). Never commit secrets to source code.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 45
+      },
+      "codeSnippet": "string secret = \u0022mysecretkey12345\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-003",
+      "title": "Weak Key Derivation Function",
+      "severity": "HIGH",
+      "description": "Rfc2898DeriveBytes using only 0 iterations (minimum recommended: 100,000).",
+      "remediation": "Use at least 100,000 iterations and a salt of at least 16 bytes (128 bits) with Rfc2898DeriveBytes.",
+      "location": {
+        "filePath": ".\\Rules\\WeakKdfRule.cs",
+        "lineNumber": 10
+      },
+      "codeSnippet": "public string Description =\u003E \u0022Using Rfc2898DeriveBytes with insufficient iterations (\u003C100,000) or salt size (\u003C16 bytes).\u0022;"
+    },
+    {
+      "ruleId": "CRYPTO-003",
+      "title": "Weak Key Derivation Function",
+      "severity": "HIGH",
+      "description": "Rfc2898DeriveBytes using only 0 iterations (minimum recommended: 100,000).",
+      "remediation": "Use at least 100,000 iterations and a salt of at least 16 bytes (128 bits) with Rfc2898DeriveBytes.",
+      "location": {
+        "filePath": ".\\Rules\\WeakKdfRule.cs",
+        "lineNumber": 33
+      },
+      "codeSnippet": "Description = $\u0022Rfc2898DeriveBytes using only {iterations} iterations (minimum recommended: 100,000).\u0022,"
+    },
+    {
+      "ruleId": "CRYPTO-003",
+      "title": "Weak Key Derivation Function",
+      "severity": "HIGH",
+      "description": "Rfc2898DeriveBytes using only 1000 iterations (minimum recommended: 100,000).",
+      "remediation": "Use at least 100,000 iterations and a salt of at least 16 bytes (128 bits) with Rfc2898DeriveBytes.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 25
+      },
+      "codeSnippet": "var kdf = new Rfc2898DeriveBytes(\u0022password\u0022, salt, 1000);"
+    },
+    {
+      "ruleId": "CRYPTO-005",
+      "title": "AES Misconfiguration",
+      "severity": "HIGH",
+      "description": "AES instance created without explicit IV generation. Ensure IV is generated using GenerateIV() or RandomNumberGenerator.",
+      "remediation": "Use CBC or GCM mode with randomly generated IVs. Never hardcode IVs. Use RandomNumberGenerator to generate unique IVs for each encryption operation.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 37
+      },
+      "codeSnippet": "var aes = Aes.Create();"
+    },
+    {
+      "ruleId": "CRYPTO-005",
+      "title": "AES Misconfiguration",
+      "severity": "HIGH",
+      "description": "AES instance created without explicit IV generation. Ensure IV is generated using GenerateIV() or RandomNumberGenerator.",
+      "remediation": "Use CBC or GCM mode with randomly generated IVs. Never hardcode IVs. Use RandomNumberGenerator to generate unique IVs for each encryption operation.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 50
+      },
+      "codeSnippet": "var aes = Aes.Create();"
+    },
+    {
+      "ruleId": "CRYPTO-007",
+      "title": "Missing Authenticated Encryption",
+      "severity": "MEDIUM",
+      "description": "Using encryption without authentication (HMAC). This is vulnerable to tampering and chosen-ciphertext attacks.",
+      "remediation": "Use authenticated encryption modes like AES-GCM or combine encryption with HMAC (Encrypt-then-MAC). Consider using higher-level APIs that provide authenticated encryption.",
+      "location": {
+        "filePath": ".\\SampleVulnerableCode.cs",
+        "lineNumber": 51
+      },
+      "codeSnippet": "var encryptor = aes.CreateEncryptor();"
+    }
+  ]
+}
